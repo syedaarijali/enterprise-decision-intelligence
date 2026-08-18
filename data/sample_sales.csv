@@ -1,0 +1,7 @@
+order_date,country,sku,quantity,unit_price,discount,returned
+2025-04-04,DE,ELEC-210,1,199.00,0.10,0
+2025-04-11,DE,HOME-100,2,149.00,0.10,0
+2025-05-06,DE,HOME-120,1,89.00,0.03,0
+2025-05-14,DE,FIT-310,2,249.00,0.03,1
+2025-05-22,FR,ELEC-210,1,199.00,0.03,0
+

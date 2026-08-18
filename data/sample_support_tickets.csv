@@ -1,0 +1,6 @@
+created_at,country,category,sentiment,subject,resolution_hours
+2025-04-12,DE,delivery,neutral,Delivery status,9
+2025-05-04,DE,checkout,negative,Payment page loops,31
+2025-05-09,DE,checkout,negative,Payment page loops,31
+2025-05-16,DE,checkout,negative,Payment page loops,31
+
